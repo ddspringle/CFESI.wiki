@@ -1,5 +1,3 @@
-# API Wrapper Documentation
-
 This document lists the currently implemented functions of the CFESI API Wrapper
 ---
 
