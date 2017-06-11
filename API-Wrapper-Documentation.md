@@ -672,24 +672,24 @@ Return a list of orders in a region
 * **typeId**	Numeric _required_ - Return orders only for this type
 
 ---
-### getOpportunitieGroups()
+### getOpportunityGroups()
 Return a list of opportunities groups 
 
 
 ---
-### getOpportunitieGroupsByGroupId()
+### getOpportunityGroupsByGroupId()
 Return information of an opportunities group 
 
 * **groupId**	Numeric _required_ - ID of an opportunities group
 * **language**	String - Language to use in the response
 
 ---
-### getOpportunitieTasks()
+### getOpportunityTasks()
 Return a list of opportunities tasks 
 
 
 ---
-### getOpportunitieTasksByTaskId()
+### getOpportunityTasksByTaskId()
 Return information of an opportunities task 
 
 * **taskId**	Numeric _required_ - ID of an opportunities task
