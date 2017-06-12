@@ -1,1 +1,1 @@
-Welcome to the CFESI wiki!
+[CFESI API Wrapper Documentation](https://github.com/ddspringle/CFESI/wiki/API-Wrapper-Documentation)
