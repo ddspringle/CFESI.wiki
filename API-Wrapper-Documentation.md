@@ -54,12 +54,16 @@ Return a list of agents research information for a character. The formula for fi
 * **characterId**	Numeric _required_ - ID for a character
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-characters.read_agents_research.v1
+
 ---
 ### getCharacterAssetsByCharacterId()
 Return a list of the characters assets 
 
 * **characterId**	Numeric _required_ - Character id of the target character
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-assets.read_assets.v1
 
 ---
 ### getCharacterBlueprintsByCharacterId()
@@ -68,6 +72,8 @@ Return a list of blueprints the character has
 * **characterId**	Numeric _required_ - ID for a character
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-characters.read_blueprints.v1
+
 ---
 ### getCharacterBookmarksByCharacterId()
 List your character's personal bookmarks 
@@ -75,12 +81,16 @@ List your character's personal bookmarks
 * **characterId**	Numeric _required_ - An EVE character ID
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-bookmarks.read_character_bookmarks.v1
+
 ---
 ### getCharacterBookmarksFoldersByCharacterId()
 List your character's personal bookmark folders 
 
 * **characterId**	Numeric _required_ - An EVE character ID
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-bookmarks.read_character_bookmarks.v1
 
 ---
 ### getCharacterCalendarByCharacterId()
@@ -90,6 +100,8 @@ Get 50 event summaries from the calendar. If no event ID is given, the resource 
 * **fromEvent**	Numeric _required_ - The event ID to retrieve events from
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-calendar.read_calendar_events.v1
+
 ---
 ### getCharacterCalendarByCharacterIdAndEventId()
 Get all the information for a specific event 
@@ -97,6 +109,8 @@ Get all the information for a specific event
 * **characterId**	Numeric _required_ - The character id requesting the event
 * **eventId**	Numeric _required_ - The id of the event requested
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-calendar.read_calendar_events.v1
 
 ---
 ### putCharacterCalendarByCharacterIdAndEventId()
@@ -107,6 +121,8 @@ Set your response status to an event
 * **response**	Any _required_ - The response value to set, overriding current value.. One of: accepted, declined, tentative
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-calendar.respond_calendar_events.v1
+
 ---
 ### getCharacterChatChannelsByCharacterId()
 Return chat channels that a character is the owner or an operator of 
@@ -114,12 +130,16 @@ Return chat channels that a character is the owner or an operator of
 * **characterId**	Numeric _required_ - ID for a character
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-characters.read_chat_channels.v1
+
 ---
 ### getCharacterClonesByCharacterId()
 A list of the character's clones 
 
 * **characterId**	Numeric _required_ - An EVE character ID
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-clones.read_clones.v1
 
 ---
 ### deleteCharacterContactsByCharacterId()
@@ -129,6 +149,8 @@ Bulk delete contacts
 * **contactIds**	Any _required_ - A list of contacts to delete
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-characters.write_contacts.v1
+
 ---
 ### getCharacterContactsByCharacterId()
 Return contacts of a character 
@@ -136,6 +158,8 @@ Return contacts of a character
 * **characterId**	Numeric _required_ - ID for a character
 * **page**	Numeric _required_ - page integer
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-characters.read_contacts.v1
 
 ---
 ### postCharacterContactsByCharacterId()
@@ -148,6 +172,8 @@ Bulk add contacts with same settings
 * **token**	String - Access token to use, if preferred over a header
 * **watched**	Boolean _required_ - Whether the new contact should be watched, note this is only effective on characters
 
+**scope**	esi-characters.write_contacts.v1
+
 ---
 ### putCharacterContactsByCharacterId()
 Bulk edit contacts with same settings 
@@ -159,12 +185,16 @@ Bulk edit contacts with same settings
 * **token**	String - Access token to use, if preferred over a header
 * **watched**	Boolean _required_ - Whether the contact should be watched, note this is only effective on characters
 
+**scope**	esi-characters.write_contacts.v1
+
 ---
 ### getCharacterContactsLabelsByCharacterId()
 Return custom labels for contacts the character defined 
 
 * **characterId**	Numeric _required_ - ID for a character
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-characters.read_contacts.v1
 
 ---
 ### getCharacterCorporationhistoryByCharacterId()
@@ -180,12 +210,16 @@ Takes a source character ID in the url and a set of target character ID's in the
 * **characters**	Any _required_ - The target characters to calculate the charge for
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-characters.read_contacts.v1
+
 ---
 ### getCharacterFittingsByCharacterId()
 Return fittings of a character 
 
 * **characterId**	Numeric _required_ - ID for a character
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-fittings.read_fittings.v1
 
 ---
 ### postCharacterFittingsByCharacterId()
@@ -195,6 +229,8 @@ Save a new fitting for a character
 * **fitting**	Any - Details about the new fitting
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-fittings.write_fittings.v1
+
 ---
 ### deleteCharacterFittingsByCharacterIdAndFittingId()
 Delete a fitting from a character 
@@ -203,6 +239,8 @@ Delete a fitting from a character
 * **fittingId**	Numeric _required_ - ID for a fitting of this character
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-fittings.write_fittings.v1
+
 ---
 ### getCharacterIndustryJobsByCharacterId()
 List industry jobs placed by a character 
@@ -210,6 +248,8 @@ List industry jobs placed by a character
 * **characterId**	Numeric _required_ - An EVE character ID
 * **includeCompleted**	Boolean _required_ - Whether retrieve completed character industry jobs as well
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-industry.read_character_jobs.v1
 
 ---
 ### getCharacterKillmailsRecentByCharacterId()
@@ -220,6 +260,8 @@ Return a list of character's recent kills and losses
 * **maxKillId**	Numeric _required_ - Only return killmails with ID smaller than this. 
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-killmails.read_killmails.v1
+
 ---
 ### getCharacterLocationByCharacterId()
 Information about the characters current location. Returns the current solar system id, and also the current station or structure ID if applicable. 
@@ -227,12 +269,16 @@ Information about the characters current location. Returns the current solar sys
 * **characterId**	Numeric _required_ - An EVE character ID
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-location.read_location.v1
+
 ---
 ### getCharacterLoyaltyPointsByCharacterId()
 Return a list of loyalty points for all corporations the character has worked for 
 
 * **characterId**	Numeric _required_ - ID for a character
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-characters.read_loyalty.v1
 
 ---
 ### getCharacterMailByCharacterId()
@@ -243,6 +289,8 @@ Return the 50 most recent mail headers belonging to the character that match the
 * **lastMailId**	Numeric - List only mail with an ID lower than the given ID, if present
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-mail.read_mail.v1
+
 ---
 ### postCharacterMailByCharacterId()
 Create and send a new mail 
@@ -251,12 +299,16 @@ Create and send a new mail
 * **mail**	Any _required_ - The mail to send
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-mail.send_mail.v1
+
 ---
 ### getCharacterMailLabelsByCharacterId()
 Return a list of the users mail labels, unread counts for each label and a total unread count. 
 
 * **characterId**	Numeric _required_ - An EVE character ID
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-mail.read_mail.v1
 
 ---
 ### postCharacterMailLabelsByCharacterId()
@@ -266,6 +318,8 @@ Create a mail label
 * **label**	Any - Label to create
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-mail.organize_mail.v1
+
 ---
 ### deleteCharacterMailLabelsByCharacterIdAndLabelId()
 Delete a mail label 
@@ -274,12 +328,16 @@ Delete a mail label
 * **labelId**	Numeric _required_ - An EVE label id
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-mail.organize_mail.v1
+
 ---
 ### getCharacterMailListsByCharacterId()
 Return all mailing lists that the character is subscribed to 
 
 * **characterId**	Numeric _required_ - An EVE character ID
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-mail.read_mail.v1
 
 ---
 ### deleteCharacterMailByCharacterIdAndMailId()
@@ -289,6 +347,8 @@ Delete a mail
 * **mailId**	Numeric _required_ - An EVE mail ID
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-mail.organize_mail.v1
+
 ---
 ### getCharacterMailByCharacterIdAndMailId()
 Return the contents of an EVE mail 
@@ -296,6 +356,8 @@ Return the contents of an EVE mail
 * **characterId**	Numeric _required_ - An EVE character ID
 * **mailId**	Numeric _required_ - An EVE mail ID
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-mail.read_mail.v1
 
 ---
 ### putCharacterMailByCharacterIdAndMailId()
@@ -306,12 +368,16 @@ Update metadata about a mail
 * **mailId**	Numeric _required_ - An EVE mail ID
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-mail.organize_mail.v1
+
 ---
 ### getCharacterMedalsByCharacterId()
 Return a list of medals the character has 
 
 * **characterId**	Numeric _required_ - ID for a character
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-characters.read_medals.v1
 
 ---
 ### getCharacterOnlineByCharacterId()
@@ -320,12 +386,16 @@ Checks if the character is currently online
 * **characterId**	Numeric _required_ - An EVE character ID
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-location.read_online.v1
+
 ---
 ### getCharacterOpportunitiesByCharacterId()
 Return a list of tasks finished by a character 
 
 * **characterId**	Numeric _required_ - ID for a character
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-characters.read_opportunities.v1
 
 ---
 ### getCharacterOrdersByCharacterId()
@@ -334,12 +404,16 @@ List market orders placed by a character
 * **characterId**	Numeric _required_ - An EVE character ID
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-markets.read_character_orders.v1
+
 ---
 ### getCharacterPlanetsByCharacterId()
 Returns a list of all planetary colonies owned by a character. 
 
 * **characterId**	Numeric _required_ - Character id of the target character
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-planets.manage_planets.v1
 
 ---
 ### getCharacterPlanetsByCharacterIdAndPlanetId()
@@ -348,6 +422,8 @@ Returns full details on the layout of a single planetary colony, including links
 * **characterId**	Numeric _required_ - Character id of the target character
 * **planetId**	Numeric _required_ - Planet id of the target planet
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-planets.manage_planets.v1
 
 ---
 ### getCharacterPortraitByCharacterId()
@@ -362,6 +438,8 @@ Returns a character's corporation roles
 * **characterId**	Numeric _required_ - A character ID
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-characters.read_corporation_roles.v1
+
 ---
 ### getCharacterSearchByCharacterId()
 Search for entities that match a given sub
@@ -373,12 +451,16 @@ Search for entities that match a given sub
 * **strict**	Boolean - Whether the search should be a strict match
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-search.search_structures.v1
+
 ---
 ### getCharacterShipByCharacterId()
 Get the current ship type, name and id 
 
 * **characterId**	Numeric _required_ - An EVE character ID
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-location.read_ship_type.v1
 
 ---
 ### getCharacterSkillqueueByCharacterId()
@@ -387,12 +469,16 @@ List the configured skill queue for the given character
 * **characterId**	Numeric _required_ - Character id of the target character
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-skills.read_skillqueue.v1
+
 ---
 ### getCharacterSkillsByCharacterId()
 List all trained skills for the given character 
 
 * **characterId**	Numeric _required_ - An EVE character ID
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-skills.read_skills.v1
 
 ---
 ### getCharacterStandingsByCharacterId()
@@ -401,12 +487,16 @@ Return character standings from agents, NPC corporations, and factions
 * **characterId**	Numeric _required_ - ID for a character
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-characters.read_standings.v1
+
 ---
 ### getCharacterWalletsByCharacterId()
 List your wallets and their balances. Characters typically have only one wallet, with wallet_id 1000 being the master wallet. 
 
 * **characterId**	Numeric _required_ - An EVE character ID
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-wallet.read_character_wallet.v1
 
 ---
 ### getCorporationNames()
@@ -444,12 +534,16 @@ Read the current list of members if the calling character is a member.
 * **corporationId**	Numeric _required_ - A corporation ID
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-corporations.read_corporation_membership.v1
+
 ---
 ### getCorporationRolesByCorporationId()
 Return the roles of all members if the character has the personnel manager role or any grantable role. 
 
 * **corporationId**	Numeric _required_ - A corporation ID
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-corporations.read_corporation_membership.v1
 
 ---
 ### getCorporationStructuresByCorporationId()
@@ -460,6 +554,8 @@ Get a list of corporation structures
 * **page**	Numeric _required_ - Which page to query, 250 structures per page
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-corporations.read_structures.v1
+
 ---
 ### putCorporationStructuresByCorporationIdAndStructureId()
 Update the vulnerability window schedule of a corporation structure 
@@ -468,6 +564,8 @@ Update the vulnerability window schedule of a corporation structure
 * **newSchedule**	Any _required_ - New vulnerability window schedule for the structure
 * **structureId**	Numeric _required_ - A structure ID
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-corporations.write_structures.v1
 
 ---
 ### getDogmaAttributes()
@@ -498,6 +596,8 @@ Return details about a fleet
 * **fleetId**	Numeric _required_ - ID for a fleet
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-fleets.read_fleet.v1
+
 ---
 ### putFleetByFleetId()
 Update settings about a fleet 
@@ -505,6 +605,8 @@ Update settings about a fleet
 * **fleetId**	Numeric _required_ - ID for a fleet
 * **newSettings**	Any _required_ - What to update for this fleet
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-fleets.write_fleet.v1
 
 ---
 ### getFleetMembersByFleetId()
@@ -514,6 +616,8 @@ Return information about fleet members
 * **language**	String - Language to use in the response
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-fleets.read_fleet.v1
+
 ---
 ### postFleetMembersByFleetId()
 Invite a character into the fleet, if a character has a CSPA charge set, it is not possible to invite them to the fleet using ESI 
@@ -522,6 +626,8 @@ Invite a character into the fleet, if a character has a CSPA charge set, it is n
 * **invitation**	Any _required_ - Details of the invitation
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-fleets.write_fleet.v1
+
 ---
 ### deleteFleetMembersByFleetIdAndMemberId()
 Kick a fleet member 
@@ -529,6 +635,8 @@ Kick a fleet member
 * **fleetId**	Numeric _required_ - ID for a fleet
 * **memberId**	Numeric _required_ - The character ID of a member in this fleet
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-fleets.write_fleet.v1
 
 ---
 ### putFleetMembersByFleetIdAndMemberId()
@@ -539,6 +647,8 @@ Move a fleet member around
 * **movement**	Any _required_ - Details of the invitation
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-fleets.write_fleet.v1
+
 ---
 ### deleteFleetSquadsByFleetIdAndSquadId()
 Delete a fleet squad, only empty squads can be deleted 
@@ -546,6 +656,8 @@ Delete a fleet squad, only empty squads can be deleted
 * **fleetId**	Numeric _required_ - ID for a fleet
 * **squadId**	Numeric _required_ - The squad to delete
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-fleets.write_fleet.v1
 
 ---
 ### putFleetSquadsByFleetIdAndSquadId()
@@ -556,6 +668,8 @@ Rename a fleet squad
 * **squadId**	Numeric _required_ - The squad to rename
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-fleets.write_fleet.v1
+
 ---
 ### getFleetWingsByFleetId()
 Return information about wings in a fleet 
@@ -564,12 +678,16 @@ Return information about wings in a fleet
 * **language**	String - Language to use in the response
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-fleets.read_fleet.v1
+
 ---
 ### postFleetWingsByFleetId()
 Create a new wing in a fleet 
 
 * **fleetId**	Numeric _required_ - ID for a fleet
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-fleets.write_fleet.v1
 
 ---
 ### deleteFleetWingsByFleetIdAndWingId()
@@ -578,6 +696,8 @@ Delete a fleet wing, only empty wings can be deleted. The wing may contain squad
 * **fleetId**	Numeric _required_ - ID for a fleet
 * **token**	String - Access token to use, if preferred over a header
 * **wingId**	Numeric _required_ - The wing to delete
+
+**scope**	esi-fleets.write_fleet.v1
 
 ---
 ### putFleetWingsByFleetIdAndWingId()
@@ -588,6 +708,8 @@ Rename a fleet wing
 * **token**	String - Access token to use, if preferred over a header
 * **wingId**	Numeric _required_ - The wing to rename
 
+**scope**	esi-fleets.write_fleet.v1
+
 ---
 ### postFleetWingsSquadsByFleetIdAndWingId()
 Create a new squad in a fleet 
@@ -595,6 +717,8 @@ Create a new squad in a fleet
 * **fleetId**	Numeric _required_ - ID for a fleet
 * **token**	String - Access token to use, if preferred over a header
 * **wingId**	Numeric _required_ - The wing_id to create squad in
+
+**scope**	esi-fleets.write_fleet.v1
 
 ---
 ### getIncursions()
@@ -654,6 +778,8 @@ Return all orders in a structure
 * **page**	Numeric _required_ - Which page to query, starting at 1
 * **structureId**	Numeric _required_ - Return orders in this structure
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-markets.structure_markets.v1
 
 ---
 ### getMarketHistoryByRegionId()
@@ -742,12 +868,16 @@ Set a solar system as autopilot waypoint
 * **destinationId**	Numeric _required_ - The destination to travel to, can be solar system, station or structure's id
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-ui.write_waypoint.v1
+
 ---
 ### postUiOpenwindowContract()
 Open the contract window inside the client 
 
 * **contractId**	Numeric _required_ - The contract to open
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-ui.open_window.v1
 
 ---
 ### postUiOpenwindowInformation()
@@ -756,6 +886,8 @@ Open the information window for a character, corporation or alliance inside the 
 * **targetId**	Numeric _required_ - The target to open
 * **token**	String - Access token to use, if preferred over a header
 
+**scope**	esi-ui.open_window.v1
+
 ---
 ### postUiOpenwindowMarketdetails()
 Open the market details window for a specific typeID inside the client 
@@ -763,12 +895,16 @@ Open the market details window for a specific typeID inside the client
 * **token**	String - Access token to use, if preferred over a header
 * **typeId**	Numeric _required_ - The item type to open in market window
 
+**scope**	esi-ui.open_window.v1
+
 ---
 ### postUiOpenwindowNewmail()
 Open the New Mail window, according to settings from the request if applicable 
 
 * **newMail**	Any _required_ - The details of mail to create
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-ui.open_window.v1
 
 ---
 ### getUniverseBloodlines()
@@ -895,6 +1031,8 @@ Returns information on requested structure, if you are on the ACL. Otherwise, re
 
 * **structureId**	Numeric _required_ - An Eve structure ID
 * **token**	String - Access token to use, if preferred over a header
+
+**scope**	esi-universe.read_structures.v1
 
 ---
 ### getUniverseSystemJumps()
